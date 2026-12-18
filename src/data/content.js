@@ -847,7 +847,7 @@ export const siteData = {
     {
       id: 1,
       name: 'AMOD KUMAR SINGH',
-      img: '/assets/images/producers/producer_placeholder.webp',
+      img: '/assets/images/producers/amodkumarsingh.webp',
       vision: 'Pioneering cutting-edge cinematic storytelling with unwavering dedication to craft, strategic leadership, and creative integrity.',
     },
     {
@@ -859,7 +859,7 @@ export const siteData = {
     {
       id: 3,
       name: 'KRISHNA PANDEY',
-      img: '/assets/images/producers/producer_placeholder.webp',
+      img: '/assets/images/producers/krishnapandey.webp',
       vision: 'Driving visionary collaborations, institutional growth, and technical excellence from script development to theatrical release.',
     }
   ],
