@@ -765,37 +765,37 @@ export const siteData = {
       {
         name: 'Krishna Pandey',
         monogram: 'KS',
-        img: '/assets/images/producers/producer_placeholder.webp',
+        img: '/assets/images/producers/krishnapandey.webp',
         vision: 'Creating meaningful cinematic experiences through powerful storytelling, creative excellence, and a deep connection with Indian culture.'
       },
       {
         name: 'Pawan Kumar',
         monogram: 'PS',
-        img: '/assets/images/producers/producer_placeholder.webp',
+        img: null,
         vision: 'Fostering cultural authenticity and cinematic scale that leaves an enduring legacy in Indian cinema.'
       },
       {
         name: 'Amod Kumar Singh',
         monogram: 'AS',
-        img: '/assets/images/producers/producer_placeholder.webp',
+        img: '/assets/images/producers/amodkumarsingh.webp',
         vision: 'Pioneering cutting-edge cinematic storytelling with unwavering dedication to craft and creative integrity.'
       },
       {
         name: 'Krishna Kant Rai',
         monogram: 'KS',
-        img: '/assets/images/producers/producer_placeholder.webp',
+        img: '/assets/images/producers/krishnakantrai.webp',
         vision: 'Driving visionary collaborations and technical excellence from script development to theatrical release.'
       },
       {
         name: 'Shantanu Kumar',
         monogram: 'SS',
-        img: '/assets/images/producers/producer_placeholder.webp',
+        img: '/assets/images/producers/shantanukumar.webp',
         vision: 'Empowering fearless storytelling and groundbreaking audiovisual experiences for modern cinema lovers.'
       },
       {
         name: 'Vipul Rai',
         monogram: 'VS',
-        img: '/assets/images/producers/producer_placeholder.webp',
+        img: '/assets/images/producers/vipulrai.webp',
         vision: 'Committed to bringing transformative, socially resonant narratives to life with unmatched production value.'
       }
     ],

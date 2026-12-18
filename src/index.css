@@ -2637,6 +2637,12 @@ button {
    Comprehensive Mobile & Tablet Responsive Design System
    Breakpoints: 1024px (Tablet Landscape), 768px (Tablet), 480px (Mobile), 360px (Small Mobile)
    ========================================================================== */
+@media (max-width: 1200px) {
+  .producer-photo-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 1024px) {
   :root {
     --container-pad: 32px;
@@ -3105,6 +3111,30 @@ button {
   gap: 28px;
 }
 
+.producer-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.producer-text-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 24px;
+}
+
+.producer-card-media {
+  aspect-ratio: 1 / 1;
+}
+
+.producer-text-card {
+  border-top: 2px solid rgba(212, 166, 42, 0.45);
+}
+
+.producer-text-card .visionary-card-body {
+  padding: 24px 22px;
+}
+
 .visionary-card {
   width: 100%;
   min-width: 0;
@@ -3178,6 +3208,12 @@ button {
   }
 }
 
+@media (max-width: 1200px) {
+  .producer-photo-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 1024px) {
   .about-hero-section {
     padding: 104px var(--container-pad) 64px;
@@ -3193,6 +3229,9 @@ button {
   .about-roster-section {
     padding: 80px var(--container-pad) 96px;
     gap: 56px;
+  }
+  .producer-photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -3299,7 +3338,9 @@ button {
   .about-split-section {
     padding: 0 var(--container-pad) 44px;
   }
-  .about-team-grid {
+  .about-team-grid,
+  .producer-photo-grid,
+  .producer-text-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 20px;
   }

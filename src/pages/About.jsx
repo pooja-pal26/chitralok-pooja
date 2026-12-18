@@ -5,16 +5,27 @@ import { siteData } from '../data/content';
 import GoldenCTA from '../components/GoldenCTA';
 
 /** Renders a single roster member card with responsive image framing and optional action link. */
-function TeamCard({ person, objectPosition = 'center top', compactCredit = false, actionLink = null }) {
+function TeamCard({ person, objectPosition = 'center top', compactCredit = false, actionLink = null, mediaClassName = '' }) {
   const roleLabel = person.subtitle || person.role;
   const secondaryText = compactCredit ? (person.credit || person.vision) : person.credit;
   const quoteText = compactCredit ? null : (person.vision || person.notes);
+  const hasImage = Boolean(person.img);
 
   return (
-    <div className="visionary-card">
-      <div className="visionary-card-media">
-        {actionLink ? (
-          <Link to={actionLink.to} style={{ display: 'block', width: '100%', height: '100%' }}>
+    <div className={`visionary-card${hasImage ? '' : ' producer-text-card'}`}>
+      {hasImage && (
+        <div className={`visionary-card-media ${mediaClassName}`.trim()}>
+          {actionLink ? (
+            <Link to={actionLink.to} style={{ display: 'block', width: '100%', height: '100%' }}>
+              <img
+                src={person.img}
+                alt={person.name}
+                loading="lazy"
+                className="visionary-card-img"
+                style={{ objectPosition }}
+              />
+            </Link>
+          ) : (
             <img
               src={person.img}
               alt={person.name}
@@ -22,23 +33,15 @@ function TeamCard({ person, objectPosition = 'center top', compactCredit = false
               className="visionary-card-img"
               style={{ objectPosition }}
             />
-          </Link>
-        ) : (
-          <img
-            src={person.img}
-            alt={person.name}
-            loading="lazy"
-            className="visionary-card-img"
-            style={{ objectPosition }}
-          />
-        )}
-        <div style={{
-          position: 'absolute',
-          inset: 0,
-          background: 'linear-gradient(180deg, rgba(7,7,7,0.1) 0%, rgba(7,7,7,0.3) 50%, rgba(7,7,7,0.92) 100%)',
-          pointerEvents: 'none'
-        }} />
-      </div>
+          )}
+          <div style={{
+            position: 'absolute',
+            inset: 0,
+            background: 'linear-gradient(180deg, rgba(7,7,7,0.12) 0%, rgba(7,7,7,0.22) 55%, rgba(7,7,7,0.92) 100%)',
+            pointerEvents: 'none'
+          }} />
+        </div>
+      )}
 
       <div className="visionary-card-body">
         {actionLink ? (
@@ -235,16 +238,39 @@ export default function About() {
             title="01 · PRODUCERS"
             // subtitle={`${about.producers?.length || 6} Executive Producers`}
           />
-          <div className="about-team-grid">
-            {about.producers && about.producers.map((producer, idx) => (
-              <TeamCard
-                key={idx}
-                person={producer}
-                objectPosition="center center"
-                compactCredit
-              />
-            ))}
-          </div>
+          {(() => {
+            const producers = about.producers || [];
+            const photoProducers = producers.filter((p) => Boolean(p.img));
+            const textProducers = producers.filter((p) => !p.img);
+            return (
+              <>
+                {photoProducers.length > 0 && (
+                  <div className="producer-photo-grid">
+                    {photoProducers.map((producer, idx) => (
+                      <TeamCard
+                        key={producer.name || idx}
+                        person={producer}
+                        objectPosition="center top"
+                        mediaClassName="producer-card-media"
+                        compactCredit
+                      />
+                    ))}
+                  </div>
+                )}
+                {textProducers.length > 0 && (
+                  <div className="producer-text-grid">
+                    {textProducers.map((producer, idx) => (
+                      <TeamCard
+                        key={producer.name || idx}
+                        person={producer}
+                        compactCredit
+                      />
+                    ))}
+                  </div>
+                )}
+              </>
+            );
+          })()}
         </div>
 
         {/* 2. SECOND: DIRECTORS */}
