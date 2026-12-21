@@ -2637,12 +2637,6 @@ button {
    Comprehensive Mobile & Tablet Responsive Design System
    Breakpoints: 1024px (Tablet Landscape), 768px (Tablet), 480px (Mobile), 360px (Small Mobile)
    ========================================================================== */
-@media (max-width: 1200px) {
-  .producer-photo-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
 @media (max-width: 1024px) {
   :root {
     --container-pad: 32px;
@@ -3113,8 +3107,8 @@ button {
 
 .producer-photo-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
 }
 
 .producer-text-grid {
@@ -3205,12 +3199,6 @@ button {
     color: #070707;
     border-color: var(--gold-primary);
     box-shadow: 0 4px 18px rgba(212, 166, 42, 0.35);
-  }
-}
-
-@media (max-width: 1200px) {
-  .producer-photo-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 

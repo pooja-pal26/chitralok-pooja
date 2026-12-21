@@ -638,7 +638,7 @@ export const siteData = {
       type: 'video',
       videoSrc: '/assets/videos/bts/bts_clip_04_director_on_rig.mp4',
       poster: '/assets/images/bts/bts_clip_04_director_on_rig_poster.webp',
-      title: 'Pushpendra Singh Directing on Rig',
+      title: 'Bts Behind the Scenes',
       meta: 'Directorial Guidance · Pacing emotional beats in high-stakes scene',
       tag: 'CINEMA CLIP #6'
     },
@@ -771,7 +771,7 @@ export const siteData = {
       {
         name: 'Pawan Kumar',
         monogram: 'PS',
-        img: null,
+        img: '/assets/images/producers/pawankumar.webp',
         vision: 'Fostering cultural authenticity and cinematic scale that leaves an enduring legacy in Indian cinema.'
       },
       {
@@ -853,7 +853,7 @@ export const siteData = {
     {
       id: 2,
       name: 'PAWAN KUMAR',
-      img: '/assets/images/producers/producer_placeholder.webp',
+      img: '/assets/images/producers/pawankumar.webp',
       vision: 'Fostering cultural authenticity and cinematic scale that leaves an enduring legacy in Indian cinema and global entertainment.',
     },
     {
